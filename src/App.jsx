@@ -449,7 +449,7 @@ function App() {
             <a href="https://wa.me/2290196815653" target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 bg-[#365B43] text-white px-7 py-4 rounded-full hover:bg-[#294735] transition">
               <MessageCircle size={19} /> Contacter sur WhatsApp
             </a>
-            <a href="mailto:contact@nutridiet.com" className="inline-flex items-center gap-3 border border-[#365B43] px-7 py-4 rounded-full hover:bg-[#EEF1E9] transition">
+            <a href="mailto:mamadoukiria2@gmail.com" className="inline-flex items-center gap-3 border border-[#365B43] px-7 py-4 rounded-full hover:bg-[#EEF1E9] transition">
               Nous écrire <ArrowRight size={18} />
             </a>
           </div>
