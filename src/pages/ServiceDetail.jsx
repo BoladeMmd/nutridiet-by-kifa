@@ -252,7 +252,7 @@ function ServiceDetail({ slug }) {
             </p>
 
             <a
-              href={`https://wa.me/2290196815653?text=${encodeURIComponent(`Bonjour Nutridiet by Kifa, je souhaite avoir des informations sur la prestation : ${service.title}.`)}`}
+              href={`https://wa.me/2290162635486?text=${encodeURIComponent(`Bonjour Nutridiet by Kifa, je souhaite avoir des informations sur la prestation : ${service.title}.`)}`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-3 bg-white text-[#365B43] px-7 py-4 rounded-full font-semibold hover:bg-[#EAF0E5] transition"

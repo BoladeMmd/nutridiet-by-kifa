@@ -97,7 +97,7 @@ function App() {
   Merci.
   `
 
-    const whatsappUrl = `https://wa.me/2290196815653?text=${encodeURIComponent(message)}`
+    const whatsappUrl = `https://wa.me/2290162635486?text=${encodeURIComponent(message)}`
 
     window.open(whatsappUrl, '_blank')
   }
